@@ -7,6 +7,7 @@ on:
 jobs:
   lint:
     runs-on: ubuntu-latest
+    permissions: {}
     steps:
       - uses: actions/checkout@v7
       - name: Set up Python
