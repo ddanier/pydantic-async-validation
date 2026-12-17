@@ -15,7 +15,7 @@ dependencies = [
 fastapi = ["fastapi>=0.100.0,<1.0.0"]
 
 [project.urls]
-Repository = "https://github.com/team23/pydantic-async-validation"
+Repository = "https://github.com/ddanier/pydantic-async-validation"
 
 [dependency-groups]
 dev = [
